@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    overflow: hidden;
+    overflow-y: hidden;
+}
+
+/*header*/
+
+.container {
+    background-color: #3c3333;
+    padding: 1rem;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    flex-wrap: nowrap; 
+}
+.titulo img {
+    width: 15vw; 
+    height: auto;
+    margin-left: 20vh;
+    cursor: pointer;
+    position: relative;
+}
+.opcoes {
+    flex: 1;
+    margin-left: 10vh;
+    display: flex;
+    position: relative;
+    
+}
+.opcoes ul {
+    display: flex;
+    list-style: none;
+    gap: 3rem;
+}
+.opcoes li a {
+    color: white;
+    text-decoration: none;
+    font-size:  1.5rem; 
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-wrap: wrap; 
+        justify-content: center;
+    }
+
+    .titulo,
+    .opcoes {
+        flex: 1 1 100%;
+        justify-content: center;
+        margin-top: 0.5rem;
+    }
+
+    .opcoes ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+/*header*/
+
+/*main*/
+main{
+    overflow-y: hidden;
+}
+
+.container2 {
+    display: flex;
+    background-repeat: no-repeat;
+    overflow-y: hidden;
+}
+
+.fundo {
+  position: relative;
+  min-height: 100vh;
+  width: 100vw;
+  background-color: #454545;
+  overflow-y: hidden;
+}
+
+.fundo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  background-image: url('img/fundo.png.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.4; 
+  z-index: 0;
+  overflow-y: hidden;
+}
+
+.fundo > * {
+  position: relative;
+  z-index: 1;
+  overflow-y: hidden;
+}
+.sessao {
+    width: 90%;
+    max-width: 500px;
+    background-color: #453737;
+    border-radius: 20px;
+    margin: 10vh auto;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.sessao h1 {
+    font-size: 2.5rem;
+    color: white;
+    text-align: center;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.campo label {
+    font-size: 1rem;
+    color: white;
+}
+
+.campo input {
+    padding: 0.7rem;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: none;
+    width: 100%;
+    background-color: #302424;
+    color: white;
+}
+
+.campo a {
+    background-color: #2d4d77;
+    color:white;
+    width: 50%;
+    height: 1.5rem;
+    align-self: center;
+    margin-top: 1vw;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 10px;
+    list-style: none;
+    
+}
+.campo select{
+    font-size: 1rem;
+    padding:0.7rem;
+    border-radius: 5px;
+    border: none;
+    background-color: #302424;
+    color: white;
+
+}
+.coiso {
+    display: flex;
+    flex-direction: column;
+}
+
+.coiso ul {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 0.5rem;
+    padding: 0;
+    list-style: none;
+}
+
+.coiso li {
+    text-align: center;
+}
+
+.coiso li a {
+    text-decoration: none;
+    color: white;
+}
+
+.checkbox-container{
+    color: white;
+}
